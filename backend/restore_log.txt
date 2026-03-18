@@ -1,0 +1,15 @@
+Truncating tables...
+Unique users to insert: 3
+USER LOOP: ID 1, EMAIL tprem6565@gmail.com
+User 1 inserted successfully.
+USER LOOP: ID 2, EMAIL siddarthreddy.5377@gmail.com
+User 2 inserted successfully.
+USER LOOP: ID 4, EMAIL avinashdakkili8@gmail.com
+User 4 inserted successfully.
+Inserting profile: Timmareddy Prem Kumar Reddy (ID: 1)
+Inserting profile: sodam siva Siddarth Reddy (ID: 2)
+Inserting profile: Kesava (ID: 3)
+Inserting profile: Charan (ID: 4)
+Inserting profile: dakkili Avinash (ID: 5)
+Inserting profile: dakkili Avinash (ID: 7)
+Restoration Complete!
